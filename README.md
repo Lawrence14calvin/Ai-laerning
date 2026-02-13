@@ -14,4 +14,3 @@
 
 ## How to Reach Me
 - Email: calvinlawrencecalvin544@gmail.com
-- LinkedIn: [non]
